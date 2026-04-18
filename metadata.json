@@ -1,0 +1,6 @@
+{
+  "name": "CYBER_SLITHER.sys",
+  "description": "Neural net audio override and logic cascade simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
